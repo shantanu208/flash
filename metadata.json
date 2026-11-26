@@ -1,0 +1,6 @@
+{
+  "name": "FlashMind",
+  "description": "Interactive active-recall flashcard quiz and study deck manager built with HTML5, Tailwind CSS, Vanilla JavaScript, and localStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
